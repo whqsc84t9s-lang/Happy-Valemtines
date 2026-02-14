@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>for you</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- landing -->
+  <section class="landing">
+    <p class="landing-text">
+      hi love.<br>
+      i made this for you.<br><br>
+      take your time.
+    </p>
+    <button id="enterBtn">tap here</button>
+  </section>
+
+  <!-- cards -->
+  <section class="cards hidden" id="cards">
+    <div class="card" data-modal="music">💘A song that reminds me of you💘</div>
+    <div class="card" data-modal="flowers">❤️For you❤️</div>
+    <div class="card" data-modal="about">❣️About you❣️</div>
+    <div class="card" data-modal="feeling">💕Thankyou💕</div>
+    <div class="card" data-modal="comfort">🫶Read this when you doubt us🫶</div>
+
+    <button id="finalBtn" class="hidden">one last thing</button>
+  </section>
+
+  <!-- final page -->
+  <section class="final hidden" id="final">
+    <p class="final-text">
+      love.<br><br>
+      I just want you to know this was all made for you.
+      Not to impress you.
+      Not to prove anything.
+      Just because i love you and i care about you.<br><br>
+      Im here.
+      Im choosing you.
+      And you don’t have to doubt that.<br><br>
+      That’s all i wanted to say.
+    </p>
+  </section>
+
+  <!-- modal -->
+  <div class="modal hidden" id="modal">
+    <div class="modal-content">
+      <span id="closeModal">×</span>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
